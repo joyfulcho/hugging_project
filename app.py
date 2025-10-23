@@ -19,7 +19,10 @@ import torch
 # -----------------------------
 # 1️⃣ Colab 업로드 CSV 경로
 # -----------------------------
-csv_path = "/content/youtube_influencer_db_with_topic.csv"
+
+# 수정 전 (추정): csv_path = "/content/youtube_influencer_db_with_topic.csv" 
+# 수정 후:       
+csv_path = "youtube_influencer_db_with_topic.csv"
 try:
     df = pd.read_csv(csv_path)
 except FileNotFoundError:
